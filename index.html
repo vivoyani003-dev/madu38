@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madu38 - Segar & Murni</title>
+    
+    <script>
+        function pesanSekarang(namaProduk, harga) {
+            const nomorAdmin = "6289521890032";
+            const teksPesan = `Halo Admin,\n\nSaya ingin memesan produk berikut dari website:\n\n*Produk:* ${namaProduk}\n*Harga:* ${harga}\n\nMohon informasi ketersediaan stok dan total ongkirnya ya. Terima kasih!`;
+            
+            // Format link WhatsApp
+            const urlWA = "https://wa.me/" + nomorAdmin + "?text=" + encodeURIComponent(teksPesan);
+            
+            // Membuka WhatsApp di tab baru
+            window.open(urlWA, '_blank');
+        }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-green-600">Madu<span class="text-yellow-500">38</span></div>
+            <a href="https://wa.me/6289521890032" class="text-green-500 font-bold"><i class="fab fa-whatsapp"></i> Chat Admin</a>
+        </div>
+    </nav>
+
+    <header class="bg-green-600 text-white py-12 text-center">
+        <h1 class="text-3xl md:text-5xl font-extrabold mb-4">Segar Tiap Hari, Murni Tiap Tetes</h1>
+        <p class="text-lg opacity-90">Madu Hutan Asli 100%</p>
+    </header>
+
+    <main class="container mx-auto px-4 py-10">
+        <h2 class="text-2xl font-bold mb-8 border-b-2 border-yellow-400 inline-block">Katalog Produk</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1587593810167-a84920ea084e?auto=format&fit=crop&w=400&q=80" alt="Ayam" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-lg">madu alami</h3>
+                    <p class="text-gray-500 text-sm mb-4">Berat +/- 1kg (Sudah Bersih)</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-green-600 font-bold text-xl">Rp 35.000</span>
+                        <button onclick="pesanSekarang('Ayam Utuh Segar', 'Rp 35.000')" class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 font-bold">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=400&q=80" alt="Madu" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-lg">Madu Hutan Murni</h3>
+                    <p class="text-gray-500 text-sm mb-4">Botol Kaca 500ml</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-green-600 font-bold text-xl">Rp 120.000</span>
+                        <button onclick="pesanSekarang('Madu Hutan Murni', 'Rp 120.000')" class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 font-bold">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=400&q=80" alt="Fillet" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-lg">madu sarangt</h3>
+                    <p class="text-gray-500 text-sm mb-4">enak</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-green-600 font-bold text-xl">Rp 45.000</span>
+                        <button onclick="pesanSekarang('Dada Ayam Fillet', 'Rp 45.000')" class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 font-bold">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1558583082-409143c794ca?auto=format&fit=crop&w=400&q=80" alt="Sarang" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-lg">Madu Sarang Asli</h3>
+                    <p class="text-gray-500 text-sm mb-4">madu akasia</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-green-600 font-bold text-xl">Rp 50.000</span>
+                        <button onclick="pesanSekarang('Madu Sarang Asli', 'Rp 85.000')" class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 font-bold">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-white py-8 border-t text-center">
+        <p class="text-gray-500">&copy; 2024 MaduAyamBox. Hubungi kami di 6289521890032</p>
+    </footer>
+
+</body>
+</html>
